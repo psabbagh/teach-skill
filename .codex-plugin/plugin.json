@@ -1,0 +1,39 @@
+{
+  "name": "teach",
+  "version": "1.0.0",
+  "description": "Your own tutor for anything you want to learn. Writes each lesson for where you are, ends it with a short quiz, reviews what you missed first next time, builds one-page cheat sheets, and keeps track of where you stopped. Free, local, no API keys.",
+  "author": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "homepage": "https://github.com/psabbagh/teach-skill",
+  "repository": "https://github.com/psabbagh/teach-skill",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "tutor",
+    "study",
+    "lessons",
+    "quiz",
+    "cheat-sheet"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Teach",
+    "shortDescription": "Your own tutor: lessons, quizzes, cheat sheets, progress",
+    "longDescription": "Tell it what you want to learn. It plans the lessons, writes each one for where you are, ends it with a 3 or 4 question quiz, starts the next lesson by going back over what you missed, makes one-page cheat sheets, and saves your progress so the next session picks up where you stopped. Free, local, no API keys.",
+    "developerName": "psabbagh",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/psabbagh/teach-skill",
+    "defaultPrompt": [
+      "Teach me SQL. I know Excel but have never written a query.",
+      "Where were we?",
+      "Make me a cheat sheet for what we covered."
+    ]
+  }
+}
