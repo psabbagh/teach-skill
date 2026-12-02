@@ -1,7 +1,7 @@
 {
   "name": "teach",
-  "version": "1.0.0",
-  "description": "Your own tutor for anything you want to learn. Writes each lesson for where you are, ends it with a short quiz, reviews what you missed first next time, builds one-page cheat sheets, and keeps track of where you stopped. Free, local, no API keys.",
+  "version": "1.1.0",
+  "description": "Your own tutor for anything you want to learn. Finds out where you are, plans lessons in the order the ideas build on each other, opens each lesson with a guess and ends it with a short quiz, reviews what you missed or were unsure of first next time, runs mixed practice sessions, builds one-page cheat sheets, and keeps track of where you stopped. Free, local, no API keys.",
   "author": {
     "name": "psabbagh",
     "url": "https://github.com/psabbagh"

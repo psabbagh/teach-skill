@@ -1,4 +1,4 @@
 interface:
   display_name: "Teach"
-  short_description: "Your own tutor: lessons, quizzes, cheat sheets, progress"
+  short_description: "Your own tutor: lessons, quizzes, practice, progress"
   default_prompt: "Use $teach: I want to learn SQL. Pick up where I stopped if we started already."
