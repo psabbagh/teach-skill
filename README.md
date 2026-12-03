@@ -68,14 +68,10 @@ Next time, just ask *Where were we?*
 
 | Where | Status |
 |---|---|
-| Claude Code | Tested: a plan, lesson 1 with its quiz, a cheat sheet, then a new session that picked up where the learner stopped and opened lesson 2 with what they missed |
-| Codex | Tested: the same two sessions |
+| Claude Code | Tested on 1.1, installed from this repo: the opening questions, a plan it waited on until the learner said yes, a lesson that opened with a guess, quiz answers sorted by how sure the learner was, then a new session that picked up where they stopped and ran a mixed practice round, retesting a miss before it ended |
+| Codex | Tested on 1.1, installed from this repo: started from a saved notes file, asked its questions, waited for a yes to the plan, opened the lesson with a guess and sorted the quiz by how sure the learner was, then a new session that picked up and ran a practice round with a hint and a retest |
 | Claude apps | Not tested yet |
 | ChatGPT | Not tested yet |
-
-The host tests above were run on version 1.0. The probe, the plan you approve, guess-first
-lessons, sure/unsure quiz answers, practice sessions and teaching from notes came in 1.1 and
-are covered by the script's tests; they have not been run end to end in a host yet.
 
 ## What it needs
 
